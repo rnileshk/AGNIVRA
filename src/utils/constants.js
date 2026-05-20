@@ -1,0 +1,33 @@
+export const API_BASE_URL =
+  "http://localhost:8080";
+
+export const ROLES = {
+  ADMIN: "ADMIN",
+  EMPLOYEE: "EMPLOYEE",
+};
+
+export const REQUEST_STATUS = {
+  PENDING: "PENDING",
+  REVIEWING: "REVIEWING",
+  ACCEPTED: "ACCEPTED",
+  REJECTED: "REJECTED",
+  IN_PROGRESS: "IN_PROGRESS",
+  COMPLETED: "COMPLETED",
+};
+
+export const PAYMENT_STATUS = {
+  PENDING: "PENDING",
+  PAID: "PAID",
+  FAILED: "FAILED",
+};
+
+export const PROJECT_STATUS = {
+  PENDING: "PENDING",
+  IN_PROGRESS: "IN_PROGRESS",
+  COMPLETED: "COMPLETED",
+};
+
+export const EMPLOYEE_STATUS = {
+  ACTIVE: "ACTIVE",
+  INACTIVE: "INACTIVE",
+};
